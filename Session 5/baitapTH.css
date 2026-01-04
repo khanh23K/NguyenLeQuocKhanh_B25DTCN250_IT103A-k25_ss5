@@ -1,0 +1,32 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+    color: white;
+    background-color: #0384c6;
+}
+.Heading {
+    color: darkblue;
+}
+.description i {
+    color: #0384c6;
+
+}
+.services-item {
+    list-style: none;
+}
+.services-item:hover{
+    color: #0384c6;
+}
+.description {
+}
+.note {
+    color: red;
+}
+.footer{
+    background-color: #0384c6;
+    color: white;
+}
+
+
+

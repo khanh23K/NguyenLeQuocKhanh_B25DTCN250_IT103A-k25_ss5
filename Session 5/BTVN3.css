@@ -1,0 +1,17 @@
+h1{
+    color:#1e90ff;
+    margin-bottom: -14px;
+    font-family: sans-serif;
+}
+.through{
+    text-decoration: line-through;
+}
+.bold{
+    font-weight: bold;
+}
+.spacing{
+    letter-spacing: 1px;
+}
+#background{
+    background-color: #f4f4f9;
+}
